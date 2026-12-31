@@ -1,0 +1,224 @@
+[
+ {
+  "text": "Une",
+  "type": "word",
+  "start": 0.07,
+  "end": 0.139
+ },
+ {
+  "text": "prise",
+  "type": "word",
+  "start": 0.209,
+  "end": 0.348
+ },
+ {
+  "text": "dehors",
+  "type": "word",
+  "start": 0.417,
+  "end": 0.696
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 0.908,
+  "end": 0.943
+ },
+ {
+  "text": "deux",
+  "type": "word",
+  "start": 0.977,
+  "end": 1.047
+ },
+ {
+  "text": "règles.",
+  "type": "word",
+  "start": 1.117,
+  "end": 1.566
+ },
+ {
+  "text": "Un",
+  "type": "word",
+  "start": 1.636,
+  "end": 1.705
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 1.893,
+  "end": 2.009
+ },
+ {
+  "text": "indice",
+  "type": "word",
+  "start": 2.126,
+  "end": 2.241
+ },
+ {
+  "text": "IP",
+  "type": "word",
+  "start": 2.311,
+  "end": 2.519
+ },
+ {
+  "text": "quarante-quatre",
+  "type": "word",
+  "start": 2.589,
+  "end": 3.006
+ },
+ {
+  "text": "au",
+  "type": "word",
+  "start": 3.215,
+  "end": 3.285
+ },
+ {
+  "text": "minimum,",
+  "type": "word",
+  "start": 3.354,
+  "end": 3.98
+ },
+ {
+  "text": "contre",
+  "type": "word",
+  "start": 4.119,
+  "end": 4.259
+ },
+ {
+  "text": "les",
+  "type": "word",
+  "start": 4.293,
+  "end": 4.328
+ },
+ {
+  "text": "projections",
+  "type": "word",
+  "start": 4.398,
+  "end": 4.746
+ },
+ {
+  "text": "d'eau.",
+  "type": "word",
+  "start": 4.78,
+  "end": 5.177
+ },
+ {
+  "text": "Deux",
+  "type": "word",
+  "start": 5.212,
+  "end": 5.316
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 5.562,
+  "end": 5.585
+ },
+ {
+  "text": "le",
+  "type": "word",
+  "start": 5.608,
+  "end": 5.631
+ },
+ {
+  "text": "circuit",
+  "type": "word",
+  "start": 5.701,
+  "end": 5.979
+ },
+ {
+  "text": "passe",
+  "type": "word",
+  "start": 6.049,
+  "end": 6.188
+ },
+ {
+  "text": "sous",
+  "type": "word",
+  "start": 6.234,
+  "end": 6.327
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 6.362,
+  "end": 6.396
+ },
+ {
+  "text": "différentiel",
+  "type": "word",
+  "start": 6.466,
+  "end": 6.953
+ },
+ {
+  "text": "trente",
+  "type": "word",
+  "start": 7.022,
+  "end": 7.231
+ },
+ {
+  "text": "milliampères.",
+  "type": "word",
+  "start": 7.301,
+  "end": 7.899
+ },
+ {
+  "text": "Une",
+  "type": "word",
+  "start": 7.969,
+  "end": 8.038
+ },
+ {
+  "text": "prise",
+  "type": "word",
+  "start": 8.142,
+  "end": 8.247
+ },
+ {
+  "text": "d'intérieur",
+  "type": "word",
+  "start": 8.316,
+  "end": 8.664
+ },
+ {
+  "text": "sous",
+  "type": "word",
+  "start": 8.699,
+  "end": 8.803
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 8.838,
+  "end": 8.873
+ },
+ {
+  "text": "pluie,",
+  "type": "word",
+  "start": 8.942,
+  "end": 9.36
+ },
+ {
+  "text": "ça",
+  "type": "word",
+  "start": 9.429,
+  "end": 9.499
+ },
+ {
+  "text": "ne",
+  "type": "word",
+  "start": 9.534,
+  "end": 9.569
+ },
+ {
+  "text": "passe",
+  "type": "word",
+  "start": 9.638,
+  "end": 9.777
+ },
+ {
+  "text": "pas.",
+  "type": "word",
+  "start": 9.847,
+  "end": 10.195
+ }
+]
