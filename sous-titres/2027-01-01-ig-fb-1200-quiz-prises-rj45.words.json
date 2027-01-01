@@ -1,0 +1,188 @@
+[
+ {
+  "text": "Un",
+  "type": "word",
+  "start": 0.07,
+  "end": 0.104
+ },
+ {
+  "text": "T",
+  "type": "word",
+  "start": 0.139,
+  "end": 0.209
+ },
+ {
+  "text": "trois",
+  "type": "word",
+  "start": 0.278,
+  "end": 0.383
+ },
+ {
+  "text": "neuf.",
+  "type": "word",
+  "start": 0.417,
+  "end": 0.775
+ },
+ {
+  "text": "Combien",
+  "type": "word",
+  "start": 0.845,
+  "end": 0.984
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 1.053,
+  "end": 1.123
+ },
+ {
+  "text": "prises",
+  "type": "word",
+  "start": 1.262,
+  "end": 1.401
+ },
+ {
+  "text": "R",
+  "type": "word",
+  "start": 1.54,
+  "end": 1.61
+ },
+ {
+  "text": "J",
+  "type": "word",
+  "start": 1.68,
+  "end": 1.749
+ },
+ {
+  "text": "quarante-cinq",
+  "type": "word",
+  "start": 1.784,
+  "end": 2.097
+ },
+ {
+  "text": "au",
+  "type": "word",
+  "start": 2.167,
+  "end": 2.236
+ },
+ {
+  "text": "minimum",
+  "type": "word",
+  "start": 2.445,
+  "end": 2.653
+ },
+ {
+  "text": "?",
+  "type": "word",
+  "start": 2.903,
+  "end": 2.927
+ },
+ {
+  "text": "Deux",
+  "type": "word",
+  "start": 2.949,
+  "end": 3.328
+ },
+ {
+  "text": "quatre",
+  "type": "word",
+  "start": 3.362,
+  "end": 3.814
+ },
+ {
+  "text": "ou",
+  "type": "word",
+  "start": 3.884,
+  "end": 3.954
+ },
+ {
+  "text": "six",
+  "type": "word",
+  "start": 4.093,
+  "end": 4.232
+ },
+ {
+  "text": "?",
+  "type": "word",
+  "start": 4.403,
+  "end": 4.431
+ },
+ {
+  "text": "Quatre",
+  "type": "word",
+  "start": 4.514,
+  "end": 4.96
+ },
+ {
+  "text": "dont",
+  "type": "word",
+  "start": 5.099,
+  "end": 5.238
+ },
+ {
+  "text": "deux",
+  "type": "word",
+  "start": 5.273,
+  "end": 5.377
+ },
+ {
+  "text": "dans",
+  "type": "word",
+  "start": 5.401,
+  "end": 5.447
+ },
+ {
+  "text": "le",
+  "type": "word",
+  "start": 5.481,
+  "end": 5.516
+ },
+ {
+  "text": "séjour.",
+  "type": "word",
+  "start": 5.586,
+  "end": 6.065
+ },
+ {
+  "text": "C'est",
+  "type": "word",
+  "start": 6.089,
+  "end": 6.135
+ },
+ {
+  "text": "le",
+  "type": "word",
+  "start": 6.204,
+  "end": 6.274
+ },
+ {
+  "text": "minimum",
+  "type": "word",
+  "start": 6.482,
+  "end": 6.691
+ },
+ {
+  "text": "pour",
+  "type": "word",
+  "start": 6.761,
+  "end": 6.83
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 6.865,
+  "end": 6.9
+ },
+ {
+  "text": "logement",
+  "type": "word",
+  "start": 6.969,
+  "end": 7.178
+ },
+ {
+  "text": "neuf.",
+  "type": "word",
+  "start": 7.213,
+  "end": 7.665
+ }
+]

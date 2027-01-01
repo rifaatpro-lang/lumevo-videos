@@ -1,0 +1,266 @@
+[
+ {
+  "text": "Le",
+  "type": "word",
+  "start": 0.07,
+  "end": 0.139
+ },
+ {
+  "text": "disjoncteur",
+  "type": "word",
+  "start": 0.209,
+  "end": 0.557
+ },
+ {
+  "text": "saute",
+  "type": "word",
+  "start": 0.626,
+  "end": 0.904
+ },
+ {
+  "text": "tout",
+  "type": "word",
+  "start": 0.974,
+  "end": 1.043
+ },
+ {
+  "text": "le",
+  "type": "word",
+  "start": 1.078,
+  "end": 1.113
+ },
+ {
+  "text": "temps.",
+  "type": "word",
+  "start": 1.183,
+  "end": 1.424
+ },
+ {
+  "text": "Vous",
+  "type": "word",
+  "start": 1.508,
+  "end": 1.647
+ },
+ {
+  "text": "en",
+  "type": "word",
+  "start": 1.682,
+  "end": 1.717
+ },
+ {
+  "text": "mettez",
+  "type": "word",
+  "start": 1.786,
+  "end": 1.949
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 1.971,
+  "end": 1.995
+ },
+ {
+  "text": "plus",
+  "type": "word",
+  "start": 2.064,
+  "end": 2.134
+ },
+ {
+  "text": "gros.",
+  "type": "word",
+  "start": 2.169,
+  "end": 2.412
+ },
+ {
+  "text": "Ça",
+  "type": "word",
+  "start": 2.622,
+  "end": 2.692
+ },
+ {
+  "text": "passe",
+  "type": "word",
+  "start": 2.762,
+  "end": 3.179
+ },
+ {
+  "text": "ou",
+  "type": "word",
+  "start": 3.214,
+  "end": 3.249
+ },
+ {
+  "text": "ça",
+  "type": "word",
+  "start": 3.318,
+  "end": 3.388
+ },
+ {
+  "text": "saute",
+  "type": "word",
+  "start": 3.457,
+  "end": 3.666
+ },
+ {
+  "text": "?",
+  "type": "word",
+  "start": 3.764,
+  "end": 3.764
+ },
+ {
+  "text": "Ça",
+  "type": "word",
+  "start": 3.906,
+  "end": 3.964
+ },
+ {
+  "text": "ne",
+  "type": "word",
+  "start": 3.999,
+  "end": 4.069
+ },
+ {
+  "text": "passe",
+  "type": "word",
+  "start": 4.138,
+  "end": 4.277
+ },
+ {
+  "text": "pas.",
+  "type": "word",
+  "start": 4.347,
+  "end": 4.556
+ },
+ {
+  "text": "Un",
+  "type": "word",
+  "start": 4.726,
+  "end": 4.796
+ },
+ {
+  "text": "disjoncteur",
+  "type": "word",
+  "start": 4.865,
+  "end": 5.213
+ },
+ {
+  "text": "plus",
+  "type": "word",
+  "start": 5.283,
+  "end": 5.422
+ },
+ {
+  "text": "gros",
+  "type": "word",
+  "start": 5.457,
+  "end": 5.7
+ },
+ {
+  "text": "laisse",
+  "type": "word",
+  "start": 5.77,
+  "end": 5.909
+ },
+ {
+  "text": "le",
+  "type": "word",
+  "start": 5.979,
+  "end": 6.013
+ },
+ {
+  "text": "câble",
+  "type": "word",
+  "start": 6.048,
+  "end": 6.257
+ },
+ {
+  "text": "chauffer",
+  "type": "word",
+  "start": 6.326,
+  "end": 6.605
+ },
+ {
+  "text": "sans",
+  "type": "word",
+  "start": 6.674,
+  "end": 6.813
+ },
+ {
+  "text": "rien",
+  "type": "word",
+  "start": 6.918,
+  "end": 7.022
+ },
+ {
+  "text": "couper.",
+  "type": "word",
+  "start": 7.092,
+  "end": 7.491
+ },
+ {
+  "text": "Sur",
+  "type": "word",
+  "start": 7.561,
+  "end": 7.63
+ },
+ {
+  "text": "du",
+  "type": "word",
+  "start": 7.7,
+  "end": 7.839
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 7.874,
+  "end": 7.909
+ },
+ {
+  "text": "virgule",
+  "type": "word",
+  "start": 7.978,
+  "end": 8.187
+ },
+ {
+  "text": "cinq",
+  "type": "word",
+  "start": 8.257,
+  "end": 8.396
+ },
+ {
+  "text": "millimètre",
+  "type": "word",
+  "start": 8.465,
+  "end": 8.743
+ },
+ {
+  "text": "carré",
+  "type": "word",
+  "start": 8.813,
+  "end": 9.091
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 9.367,
+  "end": 9.401
+ },
+ {
+  "text": "seize",
+  "type": "word",
+  "start": 9.436,
+  "end": 9.575
+ },
+ {
+  "text": "ampères",
+  "type": "word",
+  "start": 9.645,
+  "end": 9.923
+ },
+ {
+  "text": "maximum.",
+  "type": "word",
+  "start": 10.167,
+  "end": 10.619
+ }
+]

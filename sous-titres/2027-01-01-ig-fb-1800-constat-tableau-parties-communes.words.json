@@ -1,0 +1,200 @@
+[
+ {
+  "text": "Un",
+  "type": "word",
+  "start": 0.119,
+  "end": 0.139
+ },
+ {
+  "text": "tableau",
+  "type": "word",
+  "start": 0.243,
+  "end": 0.383
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 0.417,
+  "end": 0.487
+ },
+ {
+  "text": "parties",
+  "type": "word",
+  "start": 0.557,
+  "end": 0.765
+ },
+ {
+  "text": "communes",
+  "type": "word",
+  "start": 0.87,
+  "end": 1.252
+ },
+ {
+  "text": "trouvé",
+  "type": "word",
+  "start": 1.322,
+  "end": 1.6
+ },
+ {
+  "text": "tel",
+  "type": "word",
+  "start": 1.67,
+  "end": 1.739
+ },
+ {
+  "text": "quel.",
+  "type": "word",
+  "start": 1.809,
+  "end": 2.138
+ },
+ {
+  "text": "Les",
+  "type": "word",
+  "start": 2.207,
+  "end": 2.277
+ },
+ {
+  "text": "départs",
+  "type": "word",
+  "start": 2.346,
+  "end": 2.555
+ },
+ {
+  "text": "sont",
+  "type": "word",
+  "start": 2.59,
+  "end": 2.694
+ },
+ {
+  "text": "repérés",
+  "type": "word",
+  "start": 2.799,
+  "end": 3.042
+ },
+ {
+  "text": "à",
+  "type": "word",
+  "start": 3.077,
+  "end": 3.112
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 3.146,
+  "end": 3.181
+ },
+ {
+  "text": "main",
+  "type": "word",
+  "start": 3.251,
+  "end": 3.32
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 3.503,
+  "end": 3.572
+ },
+ {
+  "text": "paliers",
+  "type": "word",
+  "start": 3.642,
+  "end": 4.129
+ },
+ {
+  "text": "parking",
+  "type": "word",
+  "start": 4.233,
+  "end": 4.824
+ },
+ {
+  "text": "caves.",
+  "type": "word",
+  "start": 4.94,
+  "end": 5.216
+ },
+ {
+  "text": "Et",
+  "type": "word",
+  "start": 5.32,
+  "end": 5.425
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 5.494,
+  "end": 5.564
+ },
+ {
+  "text": "emplacement",
+  "type": "word",
+  "start": 5.633,
+  "end": 5.981
+ },
+ {
+  "text": "reste",
+  "type": "word",
+  "start": 6.086,
+  "end": 6.19
+ },
+ {
+  "text": "ouvert",
+  "type": "word",
+  "start": 6.225,
+  "end": 6.622
+ },
+ {
+  "text": "fils",
+  "type": "word",
+  "start": 6.657,
+  "end": 6.762
+ },
+ {
+  "text": "apparents.",
+  "type": "word",
+  "start": 6.831,
+  "end": 7.278
+ },
+ {
+  "text": "Nous",
+  "type": "word",
+  "start": 7.348,
+  "end": 7.417
+ },
+ {
+  "text": "repérons",
+  "type": "word",
+  "start": 7.487,
+  "end": 7.765
+ },
+ {
+  "text": "au",
+  "type": "word",
+  "start": 7.8,
+  "end": 7.835
+ },
+ {
+  "text": "propre",
+  "type": "word",
+  "start": 7.939,
+  "end": 8.391
+ },
+ {
+  "text": "et",
+  "type": "word",
+  "start": 8.426,
+  "end": 8.461
+ },
+ {
+  "text": "nous",
+  "type": "word",
+  "start": 8.496,
+  "end": 8.565
+ },
+ {
+  "text": "refermons.",
+  "type": "word",
+  "start": 8.6,
+  "end": 9.13
+ }
+]
