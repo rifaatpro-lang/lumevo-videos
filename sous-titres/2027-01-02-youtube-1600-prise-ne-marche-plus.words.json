@@ -1,0 +1,446 @@
+[
+ {
+  "text": "Une",
+  "type": "word",
+  "start": 0.0,
+  "end": 0.139
+ },
+ {
+  "text": "prise",
+  "type": "word",
+  "start": 0.209,
+  "end": 0.348
+ },
+ {
+  "text": "ne",
+  "type": "word",
+  "start": 0.383,
+  "end": 0.417
+ },
+ {
+  "text": "marche",
+  "type": "word",
+  "start": 0.487,
+  "end": 0.626
+ },
+ {
+  "text": "plus",
+  "type": "word",
+  "start": 0.696,
+  "end": 0.904
+ },
+ {
+  "text": "?",
+  "type": "word",
+  "start": 1.054,
+  "end": 1.1
+ },
+ {
+  "text": "Avant",
+  "type": "word",
+  "start": 1.147,
+  "end": 1.263
+ },
+ {
+  "text": "d'appeler,",
+  "type": "word",
+  "start": 1.309,
+  "end": 1.77
+ },
+ {
+  "text": "trois",
+  "type": "word",
+  "start": 1.839,
+  "end": 2.013
+ },
+ {
+  "text": "vérifications.",
+  "type": "word",
+  "start": 2.048,
+  "end": 2.856
+ },
+ {
+  "text": "Un",
+  "type": "word",
+  "start": 2.926,
+  "end": 2.995
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 3.207,
+  "end": 3.253
+ },
+ {
+  "text": "branchez",
+  "type": "word",
+  "start": 3.3,
+  "end": 3.625
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 3.694,
+  "end": 3.764
+ },
+ {
+  "text": "autre",
+  "type": "word",
+  "start": 3.833,
+  "end": 3.938
+ },
+ {
+  "text": "appareil",
+  "type": "word",
+  "start": 3.973,
+  "end": 4.32
+ },
+ {
+  "text": "sur",
+  "type": "word",
+  "start": 4.39,
+  "end": 4.46
+ },
+ {
+  "text": "cette",
+  "type": "word",
+  "start": 4.506,
+  "end": 4.599
+ },
+ {
+  "text": "prise.",
+  "type": "word",
+  "start": 4.668,
+  "end": 5.105
+ },
+ {
+  "text": "Deux",
+  "type": "word",
+  "start": 5.175,
+  "end": 5.426
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 5.552,
+  "end": 5.621
+ },
+ {
+  "text": "regardez",
+  "type": "word",
+  "start": 5.691,
+  "end": 5.969
+ },
+ {
+  "text": "si",
+  "type": "word",
+  "start": 6.004,
+  "end": 6.039
+ },
+ {
+  "text": "les",
+  "type": "word",
+  "start": 6.108,
+  "end": 6.178
+ },
+ {
+  "text": "autres",
+  "type": "word",
+  "start": 6.247,
+  "end": 6.456
+ },
+ {
+  "text": "prises",
+  "type": "word",
+  "start": 6.526,
+  "end": 6.665
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 6.7,
+  "end": 6.734
+ },
+ {
+  "text": "la",
+  "type": "word",
+  "start": 6.804,
+  "end": 6.873
+ },
+ {
+  "text": "pièce",
+  "type": "word",
+  "start": 6.943,
+  "end": 7.152
+ },
+ {
+  "text": "sont",
+  "type": "word",
+  "start": 7.198,
+  "end": 7.291
+ },
+ {
+  "text": "éteintes",
+  "type": "word",
+  "start": 7.36,
+  "end": 7.569
+ },
+ {
+  "text": "aussi,",
+  "type": "word",
+  "start": 7.673,
+  "end": 8.01
+ },
+ {
+  "text": "c'est",
+  "type": "word",
+  "start": 8.056,
+  "end": 8.15
+ },
+ {
+  "text": "souvent",
+  "type": "word",
+  "start": 8.184,
+  "end": 8.428
+ },
+ {
+  "text": "tout",
+  "type": "word",
+  "start": 8.497,
+  "end": 8.567
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 8.602,
+  "end": 8.636
+ },
+ {
+  "text": "circuit.",
+  "type": "word",
+  "start": 8.706,
+  "end": 9.153
+ },
+ {
+  "text": "Trois",
+  "type": "word",
+  "start": 9.222,
+  "end": 9.361
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 9.589,
+  "end": 9.612
+ },
+ {
+  "text": "au",
+  "type": "word",
+  "start": 9.635,
+  "end": 9.658
+ },
+ {
+  "text": "tableau",
+  "type": "word",
+  "start": 9.728,
+  "end": 9.971
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 10.006,
+  "end": 10.041
+ },
+ {
+  "text": "votre",
+  "type": "word",
+  "start": 10.076,
+  "end": 10.215
+ },
+ {
+  "text": "logement,",
+  "type": "word",
+  "start": 10.284,
+  "end": 10.841
+ },
+ {
+  "text": "cherchez",
+  "type": "word",
+  "start": 10.945,
+  "end": 11.119
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 11.154,
+  "end": 11.189
+ },
+ {
+  "text": "disjoncteur",
+  "type": "word",
+  "start": 11.258,
+  "end": 11.815
+ },
+ {
+  "text": "ou",
+  "type": "word",
+  "start": 11.884,
+  "end": 11.954
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 12.023,
+  "end": 12.058
+ },
+ {
+  "text": "différentiel",
+  "type": "word",
+  "start": 12.093,
+  "end": 12.58
+ },
+ {
+  "text": "baissé,",
+  "type": "word",
+  "start": 12.649,
+  "end": 13.082
+ },
+ {
+  "text": "et",
+  "type": "word",
+  "start": 13.117,
+  "end": 13.152
+ },
+ {
+  "text": "ne",
+  "type": "word",
+  "start": 13.221,
+  "end": 13.291
+ },
+ {
+  "text": "le",
+  "type": "word",
+  "start": 13.326,
+  "end": 13.361
+ },
+ {
+  "text": "remettez",
+  "type": "word",
+  "start": 13.43,
+  "end": 13.848
+ },
+ {
+  "text": "qu'une",
+  "type": "word",
+  "start": 13.882,
+  "end": 14.056
+ },
+ {
+  "text": "seule",
+  "type": "word",
+  "start": 14.091,
+  "end": 14.265
+ },
+ {
+  "text": "fois.",
+  "type": "word",
+  "start": 14.334,
+  "end": 14.599
+ },
+ {
+  "text": "Odeur",
+  "type": "word",
+  "start": 14.634,
+  "end": 14.808
+ },
+ {
+  "text": "de",
+  "type": "word",
+  "start": 14.878,
+  "end": 14.947
+ },
+ {
+  "text": "brûlé,",
+  "type": "word",
+  "start": 14.982,
+  "end": 15.504
+ },
+ {
+  "text": "prise",
+  "type": "word",
+  "start": 15.608,
+  "end": 15.712
+ },
+ {
+  "text": "noircie,",
+  "type": "word",
+  "start": 15.747,
+  "end": 16.408
+ },
+ {
+  "text": "ou",
+  "type": "word",
+  "start": 16.512,
+  "end": 16.617
+ },
+ {
+  "text": "ça",
+  "type": "word",
+  "start": 16.686,
+  "end": 16.756
+ },
+ {
+  "text": "saute",
+  "type": "word",
+  "start": 16.826,
+  "end": 16.965
+ },
+ {
+  "text": "encore",
+  "type": "word",
+  "start": 17.069,
+  "end": 17.243
+ },
+ {
+  "text": "?",
+  "type": "word",
+  "start": 17.445,
+  "end": 17.48
+ },
+ {
+  "text": "N'insistez",
+  "type": "word",
+  "start": 17.515,
+  "end": 18.071
+ },
+ {
+  "text": "pas",
+  "type": "word",
+  "start": 18.141,
+  "end": 18.21
+ },
+ {
+  "text": ":",
+  "type": "word",
+  "start": 18.418,
+  "end": 18.487
+ },
+ {
+  "text": "appelez",
+  "type": "word",
+  "start": 18.557,
+  "end": 18.696
+ },
+ {
+  "text": "un",
+  "type": "word",
+  "start": 18.766,
+  "end": 18.835
+ },
+ {
+  "text": "électricien.",
+  "type": "word",
+  "start": 18.87,
+  "end": 19.6
+ }
+]
